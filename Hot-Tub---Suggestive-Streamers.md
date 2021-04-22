@@ -4,6 +4,7 @@ amouranth
 artemiseylem  
 azra  
 basicbimboo  
+bexuki  
 claudiamxdrid  
 cynthiajoon  
 evaanna  
@@ -22,7 +23,6 @@ krypto_nat
 leealiciaplays  
 lily_off_valley  
 lina_asmr  
-lizahardy  
 lizahardy  
 loreliamia  
 melina  
