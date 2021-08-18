@@ -1,3 +1,5 @@
+Copy the list below, open the extension settings page and paste it into the field. Click Save and you are done.
+
 aingchuu  
 alinity
 alice_marrs  
